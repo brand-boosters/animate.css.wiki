@@ -15,6 +15,8 @@ Animate.css provides the following delays:
 | Class name          | Default delay time |
 | ------------------- | ------------------ |
 | `animate__delay-03s` | `0.3s`               |
+| `animate__delay-06s` | `0.6s`               |
+| `animate__delay-09s` | `0.9s`               |
 | `animate__delay-2s` | `2s`               |
 | `animate__delay-3s` | `3s`               |
 | `animate__delay-4s` | `4s`               |
