@@ -20,15 +20,10 @@ Import it into your file:
 import 'animate.css';
 ```
 
-Or add it directly to your webpage using a CDN:
+Or add it directly to your webpage using a CDN in functions.php:
 
 ```html
-<head>
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
-  />
-</head>
+wp_enqueue_style('animate-css', 'https://cdn.jsdelivr.net/gh/brand-boosters/animate.css@v4.1.2/animate.min.css');
 ```
 
 ### Basic usage
