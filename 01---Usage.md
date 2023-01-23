@@ -2,25 +2,7 @@
 
 ### Installing
 
-Install with npm:
-
-```shell
-$ npm install animate.css --save
-```
-
-Or install with Yarn (this will only work with appropriate tooling like Webpack, Parcel, etc. If you are not using any tool for packing or bundling your code, you can simply use the CDN method below):
-
-```shell
-$ yarn add animate.css
-```
-
-Import it into your file:
-
-```js
-import 'animate.css';
-```
-
-Or add it directly to your webpage using a CDN in functions.php:
+Add it directly to your webpage using a CDN in functions.php:
 
 ```html
 wp_enqueue_style('animate-css', 'https://cdn.jsdelivr.net/gh/brand-boosters/animate.css@v4.1.2/animate.min.css');
