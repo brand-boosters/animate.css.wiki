@@ -5,7 +5,7 @@
 Add it directly to your webpage using a CDN in functions.php:
 
 ```html
-wp_enqueue_style('animate-css', 'https://cdn.jsdelivr.net/gh/brand-boosters/animate.css@v4.1.2/animate.min.css');
+wp_enqueue_style('animate-css', 'https://cdn.jsdelivr.net/gh/brand-boosters/animate.css@v4.1.4/animate.min.css');
 ```
 
 ### Basic usage
